@@ -1,0 +1,8 @@
+
+{
+  "name": "AutoMind AI - OBD-II Diagnostic Pro",
+  "description": "An AI-driven automotive diagnostic platform that analyzes real-time OBD-II sensor data to provide expert-level mechanical insights, root cause analysis, and repair recommendations.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
